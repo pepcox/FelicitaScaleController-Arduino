@@ -1,0 +1,49 @@
+# Arduino build files
+*.o
+*.a
+*.hex
+*.elf
+*.bin
+*.map
+
+# Arduino IDE
+.DS_Store
+*.swp
+*~
+*.bak
+
+# Build directories
+build/
+*.build/
+
+# PlatformIO
+.pio/
+.vscode/
+.clang_complete
+.gcc-flags.json
+
+# Visual Studio Code
+.vscode/
+
+# Compiled files
+*.o
+*.so
+*.a
+
+# Temporary files
+*~
+*.tmp
+
+# Mac
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+.directory

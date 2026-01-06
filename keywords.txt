@@ -1,0 +1,50 @@
+#######################################
+# Syntax Coloring Map For FelicitaScale
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+FelicitaScale	KEYWORD1
+WeightData	KEYWORD1
+WeightUnit	KEYWORD1
+ConnectionStatus	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+begin	KEYWORD2
+startScanning	KEYWORD2
+stopScanning	KEYWORD2
+connect	KEYWORD2
+disconnect	KEYWORD2
+isConnected	KEYWORD2
+getStatus	KEYWORD2
+tare	KEYWORD2
+toggleUnit	KEYWORD2
+sendCommand	KEYWORD2
+onWeightChanged	KEYWORD2
+onConnectionChanged	KEYWORD2
+onBatteryChanged	KEYWORD2
+getCurrentData	KEYWORD2
+loop	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+
+UNIT_GRAMS	LITERAL1
+UNIT_OUNCES	LITERAL1
+UNIT_UNKNOWN	LITERAL1
+STATUS_DISCONNECTED	LITERAL1
+STATUS_SCANNING	LITERAL1
+STATUS_CONNECTING	LITERAL1
+STATUS_CONNECTED	LITERAL1
+CMD_TARE_PREPARE	LITERAL1
+CMD_TARE	LITERAL1
+CMD_UNIT_TOGGLE	LITERAL1
+FELICITA_SERVICE_UUID	LITERAL1
+FELICITA_CHARACTERISTIC_UUID	LITERAL1
+FELICITA_DEVICE_NAME	LITERAL1
